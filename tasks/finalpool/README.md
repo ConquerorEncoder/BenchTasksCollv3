@@ -1,3 +1,3 @@
-# Final Pool - Implemented Tasks
+# Final Pool
 
-This directory contains all implemented tasks from the Task Tracker.
+Implemented tasks are collected here.
